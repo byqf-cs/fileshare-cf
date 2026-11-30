@@ -13,7 +13,7 @@ binding = "DB"
 database_name = "fileshare-db"
 # Fill in after creating the D1 database in the Cloudflare dashboard
 # (Workers & Pages -> D1 -> Create). The id is shown on the database page.
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "abdac555-80a1-4674-ba5d-aeeeadaa8142"
 
 [[r2_buckets]]
 binding = "BUCKET"
@@ -23,7 +23,7 @@ bucket_name = "fileshare-uploads"
 # Used to build presigned upload URLs for the R2 S3 API.
 # R2_ACCOUNT_ID: your Cloudflare account id (dashboard right sidebar).
 # R2_BUCKET_NAME must match the bucket above.
-R2_ACCOUNT_ID = "REPLACE_WITH_YOUR_ACCOUNT_ID"
+R2_ACCOUNT_ID = "d8734cd72e3270c3a027deb86743768b"
 R2_BUCKET_NAME = "fileshare-uploads"
 # Secrets (set in dashboard: Worker -> Settings -> Variables and Secrets):
 #   R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY  (from an R2 API token)
